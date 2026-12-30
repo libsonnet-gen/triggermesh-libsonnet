@@ -1,0 +1,10 @@
+{
+  "description": "triggermesh jsonnet library",
+  "groups": "triggermesh.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/triggermesh/triggermesh",
+    "assets": "triggermesh-crds.yaml",
+    "versionLimit": 4
+  }
+}
